@@ -1,0 +1,16 @@
+(negative control: one mirror byte flipped on purpose; the FAIL line below is expected)
+  first bad line 192
+FAIL @306755966: negative control: 1 lines differ
+scn2 sim: 16252928 lines (992 MiB), ring 4096 KiB, 4 frames
+initial FULL: 16252928 lines, 1044250632 bytes on the ring, 306755966 cycles
+negative control: checker caught a deliberately flipped mirror byte
+frame   1: k=162529 run=1   mode=0 | written 161736 lines, sent 161736 lines in 138989 groups, 11463024 B (1.107x ideal-dense) | frame 2443221 cyc, sync  9555792 cyc
+PERF frame 1 run 1: 161736 lines, sync 59.1 cycles/line, 70.87 ring bytes/line
+frame   2: k=162529 run=256 mode=0 | written 161684 lines, sent 161684 lines in  5667 groups, 10393120 B (1.004x ideal-dense) | frame 1334516 cyc, sync  2984031 cyc
+PERF frame 2 run 256: 161684 lines, sync 18.5 cycles/line, 64.28 ring bytes/line
+frame   3: k=162529 run=1   mode=0 | written 161740 lines, sent 161740 lines in 138735 groups, 11461248 B (1.107x ideal-dense) | frame 2443286 cyc, sync  9550073 cyc
+PERF frame 3 run 1: 161740 lines, sync 59.0 cycles/line, 70.86 ring bytes/line
+frame   4: k=162529 run=256 mode=0 | written 161673 lines, sent 161673 lines in  5665 groups, 10392400 B (1.004x ideal-dense) | frame 1334516 cyc, sync  2985006 cyc
+PERF frame 4 run 256: 161673 lines, sync 18.5 cycles/line, 64.28 ring bytes/line
+done: 339386428 cycles, 646833 lines sent / 646833 written, 8765315 DMA bursts, 265620 status writes, violations 0 (expected only from disarm tests)
+RESULT: PASS (0 failures)

@@ -1,0 +1,33 @@
+﻿ident: "K7 Base C LiteDRAM v38 SCN2"
+scn2ctl: status 01 (bit0 PLL locked, bit1 ready) -> ready cleared
+scratch: 12345678 a5a55a5a OK
+sys_clk 80.0 MHz, tCK taps (half_sys8x*4): 40
+Switching SDRAM to software control.
+init sequence done (0.1 s)
+Switching SDRAM to hardware control.
+fast calibration loaded (0.7 s, 666 CSR writes)
+fast check BIST 16 MiB: errors 0
+BIST     64 KiB @0: errors 0  (write 2052 MiB/s, read 2063 MiB/s)
+BIST   1024 KiB @0: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  16384 KiB @0: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST 262144 KiB @0: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST    0-  64 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST   64- 128 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  128- 192 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  192- 256 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  256- 320 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  320- 384 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  384- 448 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  448- 512 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  512- 576 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  576- 640 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  640- 704 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  704- 768 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  768- 832 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  832- 896 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  896- 960 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST  960-1024 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST single pass 0-992 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+BIST single pass 32-1024 MiB: errors 0  (write 2063 MiB/s, read 2089 MiB/s)
+scn2ctl: ready=1 status 03
+RESULT: PASS  (total checker errors 0, 4.6 s)

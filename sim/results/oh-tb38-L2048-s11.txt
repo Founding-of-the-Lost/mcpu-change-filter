@@ -1,0 +1,18 @@
+tb38: mailbox38 + bridge + scn2, 2048 lines, ring 16 KiB, sys 40 MHz / ddr 81.3 MHz
+dead DDR clock: SCN2 read failed after 1027 sys cycles, C11 unaffected, recovered
+initial FULL ok: 131592 ring bytes, 22347 sys cycles
+frame   1: k=100    run=86  mode=1 written    100 sent    100 ok
+frame   2: k=204    run=1   mode=1 written    194 sent    194 ok
+frame   3: k=7      run=170 mode=0 written      7 sent      7 ok
+frame   4: k=100    run=1   mode=0 written     96 sent     96 ok
+frame   5: k=0      run=1   mode=0 written      0 sent      0 ok
+frame   6: k=0      run=179 mode=1 written      0 sent      0 ok
+frame 13: disarmed mid-sync; ring drops 382, sys-fence refusals 1, quiet 1
+frame 17: DDR clock died mid-sync; watchdog timeouts 2, sys-fence refusals 1, quiet 1
+frame  20: k=204    run=13  mode=0 written    199 sent    199 ok
+frame 26: disarmed mid-sync; ring drops 712, sys-fence refusals 2, quiet 1
+frame 34: DDR clock died mid-sync; watchdog timeouts 3, sys-fence refusals 4, quiet 1
+frame 39: disarmed mid-sync; ring drops 1075, sys-fence refusals 5, quiet 1
+frame  40: k=7      run=1   mode=0 written      7 sent      7 ok
+done: 457542 sys cycles, 12850 delta lines, 13378 bursts; C11 ID still 3150434d
+RESULT: PASS (0 failures)

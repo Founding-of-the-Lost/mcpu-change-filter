@@ -1,0 +1,49 @@
+1
+1
+rc 0 s 285
+$scopeinfo           5 ->       9
+BUFG                 7 ->      10
+CARRY4            1472 ->    1866
+FDCE                17 ->      25
+FDPE                15 ->      19
+FDRE             23562 ->   28678
+FDSE               616 ->     926
+IBUF                 4 ->       5
+IDELAYCTRL           0 ->       1
+IDELAYE2             0 ->      32
+INV               1069 ->    1717
+IOBUF                0 ->      32
+IOBUFDS              0 ->       4
+ISERDESE2            0 ->      32
+LUT1               364 ->      66
+LUT2             19045 ->   20392
+LUT3              5380 ->    7890
+LUT4              3119 ->    2935
+LUT5              3599 ->    4605
+LUT6             22835 ->   23670
+MUXF7             2116 ->     195
+MUXF8              677 ->      40
+OBUF                 2 ->      32
+OBUFDS               0 ->       1
+ODELAYE2             0 ->      66
+OSERDESE2            0 ->      66
+PLLE2_ADV            0 ->       1
+RAM32M             138 ->     273
+RAM64M               0 ->      86
+RAMB18E1             4 ->       0
+RAMB36E1           104 ->      56
+      1 Warnings: 691 unique messages, 691 total
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [31] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [30] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [29] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [28] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [27] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [26] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [25] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [24] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [23] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [22] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [21] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [20] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [19] is used but has no driver.
+      1 Warning: Wire mcpu_pcie_endpoint.\pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.DIB_PATTERN [18] is used but has no driver.

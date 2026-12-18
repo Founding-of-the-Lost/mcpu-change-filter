@@ -1,0 +1,17 @@
+tb38: mailbox38 + bridge + scn2, 63488 lines, ring 64 KiB, sys 40 MHz / ddr 81.3 MHz
+initial FULL ok: 4079112 ring bytes, 638916 sys cycles
+frame   1: k=6348   run=155 mode=1 written   6066 sent   6066 ok
+frame   2: k=634    run=1   mode=0 written    630 sent    630 ok
+frame   3: k=31744  run=206 mode=1 written  24784 sent  24784 ok
+frame   4: k=6348   run=1   mode=0 written   6050 sent   6050 ok
+frame   5: k=2000   run=254 mode=0 written   2000 sent   2000 ok
+frame   6: k=1      run=1   mode=0 written      1 sent      1 ok
+frame 13: disarmed mid-sync; ring drops 12538, sys-fence refusals 1, quiet 1
+frame  20: k=1      run=5   mode=1 written      1 sent      1 ok
+frame 26: disarmed mid-sync; ring drops 25088, sys-fence refusals 2, quiet 1
+frame 39: disarmed mid-sync; ring drops 38355, sys-fence refusals 2, quiet 1
+frame  40: k=7      run=128 mode=0 written      7 sent      7 ok
+frame 52: disarmed mid-sync; ring drops 51154, sys-fence refusals 3, quiet 1
+frame  60: k=100    run=1   mode=0 written    100 sent    100 ok
+done: 7501262 sys cycles, 173230 delta lines, 255554 bursts; C11 ID still 3150434d
+RESULT: PASS (0 failures)

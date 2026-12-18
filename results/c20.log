@@ -1,0 +1,60 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209200401
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\<user>\MCPU-work\v38\results\c20.ps1
+Process ID: 12456
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+== device
+
+
+Status       : OK
+FriendlyName : MCPU FPGA PCIe mailbox
+== info
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+== counter-a
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-counter-raw.jsonl
+  commands 1281  byte-identical 1281  mismatched 0  skipped(UART-framing) 0
+  PCIe: total 0.208 s, mean 162.5 us, best 141.8 us, worst 461.4 us per command
+  UART (recorded): total 20.716 s, mean 16171.9 us  ->  99x faster end to end
+== counter-b
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-counter-raw.jsonl
+  commands 1281  byte-identical 1281  mismatched 0  skipped(UART-framing) 0
+  PCIe: total 0.209 s, mean 163.5 us, best 141.7 us, worst 674.3 us per command
+  UART (recorded): total 20.716 s, mean 16171.9 us  ->  99x faster end to end
+== primary
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 1596: UART framing-layer test (status 1) - not applicable to mailbox, skipped
+line 1597: UART framing-layer test (status 2) - not applicable to mailbox, skipped
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-primary-raw.jsonl
+  commands 1599  byte-identical 1597  mismatched 0  skipped(UART-framing) 2
+  PCIe: total 0.249 s, mean 156.1 us, best 141.6 us, worst 971.5 us per command
+  UART (recorded): total 25.826 s, mean 16171.3 us  ->  104x faster end to end
+== context
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-context-raw.jsonl
+  commands 1089  byte-identical 1089  mismatched 0  skipped(UART-framing) 0
+  PCIe: total 0.172 s, mean 157.8 us, best 141.9 us, worst 478.1 us per command
+  UART (recorded): total 17.600 s, mean 16161.2 us  ->  102x faster end to end
+**********************
+Windows PowerShell transcript end
+End time: 20261209200403
+**********************

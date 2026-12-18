@@ -1,0 +1,58 @@
+{
+  "v32.clk50_global": {
+    "mhz": 50.0,
+    "reason": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i.CPLLLOCKDETCLK"
+  },
+  "clk125_clk": {
+    "mhz": 125.0,
+    "reason": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i.DRPCLK"
+  },
+  "pclk_clk": {
+    "mhz": 125.0,
+    "reason": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i.TXUSRCLK"
+  },
+  "s7pciephy_pipe_txoutclk": {
+    "mhz": 100.0,
+    "reason": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i.TXOUTCLK"
+  },
+  "s7pciephy_clkin_signal": {
+    "mhz": 100.0,
+    "reason": "PCIe MMCM input"
+  },
+  "s7pciephy_clkout_buf2": {
+    "mhz": 125.0,
+    "reason": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i.USERCLK"
+  },
+  "from592_clk": {
+    "mhz": 125.0,
+    "reason": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i.USERCLK2"
+  },
+  "history.tck_clk": {
+    "mhz": 50.0,
+    "reason": "history.tck_buf"
+  },
+  "oob_probe.source_global": {
+    "mhz": 100.0,
+    "reason": "oob_probe.source_buf"
+  },
+  "rx_probe.ref_global": {
+    "mhz": 50.0,
+    "reason": "rx_probe.ref_buf"
+  },
+  "from213_clk": {
+    "mhz": 40.0,
+    "reason": "MCPU sys_clk 40 MHz (v32 MMCM)"
+  },
+  "k7ddr_sub.main_clkout_buf0": {
+    "mhz": 80.0,
+    "reason": "DDR PLL k7ddr_sub.main_clkout0 via k7ddr_sub.BUFG"
+  },
+  "k7ddr_sub.idelay_clk": {
+    "mhz": 200.0,
+    "reason": "DDR PLL k7ddr_sub.main_clkout3 via k7ddr_sub.BUFG_3"
+  },
+  "k7ddr_sub.main_clkout_buf1": {
+    "mhz": 320.0,
+    "reason": "DDR PLL k7ddr_sub.main_clkout1 via k7ddr_sub.BUFG_1"
+  }
+}

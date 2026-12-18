@@ -1,0 +1,81 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209202644
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command Start-Transcript C:\Users\<user>\MCPU-work\v38\results\scn2-bench2.log -Force; foreach ($p in 10,1,100,300,500) { Write-Output ('===== bench ' + $p + ' permille'); & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe bench $p 3 20 }; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe info; Stop-Transcript
+Process ID: 14356
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\<user>\MCPU-work\v38\results\scn2-bench2.log
+===== bench 10 permille
+ring: dropping 3469529832 stale byte(s) left by an earlier run (wp 3469529832)
+bench: 10/1000 -> 162529 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.381        7.266       1044.3
+B copy + diff        7.481        7.307       1044.3   161728 changed
+C card deltas        0.127        0.125        11.46   161721 sent
+ideal (changed lines x 64 B)                   10.35
+C vs B: wall 59.1x  host CPU 58.5x  bytes 1.11x ideal
+===== bench 1 permille
+ring: dropping 3462856560 stale byte(s) left by an earlier run (wp 3462856560)
+bench: 1/1000 -> 16252 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.381        7.266       1044.3
+B copy + diff        7.474        7.339       1044.3     3313 changed
+C card deltas        0.014        0.014         1.17    16244 sent
+ideal (changed lines x 64 B)                    0.21
+C vs B: wall 519.3x  host CPU 521.9x  bytes 5.51x ideal
+===== bench 100 permille
+ring: dropping 3250278584 stale byte(s) left by an earlier run (wp 3250278584)
+bench: 100/1000 -> 1625292 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.381        7.151       1044.3
+B copy + diff        7.502        7.417       1044.3  1454724 changed
+C card deltas        0.738        0.727       102.90  1546865 sent
+ideal (changed lines x 64 B)                   93.10
+C vs B: wall 10.2x  host CPU 10.2x  bytes 1.11x ideal
+===== bench 300 permille
+ring: dropping 777321216 stale byte(s) left by an earlier run (wp 777321216)
+bench: 300/1000 -> 4875878 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.381        7.177       1044.3
+B copy + diff        7.528        7.245       1044.3  4136867 changed
+C card deltas        1.936        1.844       273.78  4214346 sent
+ideal (changed lines x 64 B)                  264.76
+C vs B: wall 3.9x  host CPU 3.9x  bytes 1.03x ideal
+===== bench 500 permille
+ring: dropping 1722046800 stale byte(s) left by an earlier run (wp 1722046800)
+bench: 500/1000 -> 8126464 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.381        7.214       1044.3
+B copy + diff        7.545        7.448       1044.3  6397863 changed
+C card deltas        2.925        2.867       413.63  6399411 sent
+ideal (changed lines x 64 B)                  409.46
+C vs B: wall 2.6x  host CPU 2.6x  bytes 1.01x ideal
+driver: ring bus 0x800000 size 4198400 (ring 4096 KiB) armed true setup 0x0 query 0xc00000bb
+card: 0x44c 0x3 ops 1295
+SCN2 status 0x1e: busy 0 en 1 bme 1 ring_idle 1 ddr_ready 1
+sys fence 0x4fc 0x80000000: quiet 1 bridge_dead 0 watchdog timeouts 0 refused bursts 0
+  frames       1264
+  line writes  932462692
+  lines sent   6400232
+  groups sent  507904
+  clocks       234007252
+  anomalies    0
+  wp           1168692952
+  rp           1168692952
+  ops          1295
+**********************
+Windows PowerShell transcript end
+End time: 20261209203637
+**********************

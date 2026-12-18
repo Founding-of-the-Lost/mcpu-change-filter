@@ -1,0 +1,27 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209200518
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command Start-Transcript C:\Users\<user>\MCPU-work\v38\results\scn2-smoke.log -Force; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe smoke; exit $LASTEXITCODE; Stop-Transcript
+Process ID: 22812
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\<user>\MCPU-work\v38\results\scn2-smoke.log
+fence check: driver ring bus 0x800000, 4096 KiB, armed true | card base 0x800000 log2 22
+before: sys fence refusals 0 watchdog 0 | ring violations 0
+DMA-free frame: 1 line write(s) into DDR3 (expect 1)
+error: status wp 1342177280 ahead of rp 0 by more than the ring
+**********************
+Windows PowerShell transcript end
+End time: 20261209200518
+**********************

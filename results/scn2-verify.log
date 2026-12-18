@@ -1,0 +1,51 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209200744
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command Start-Transcript C:\Users\<user>\MCPU-work\v38\results\scn2-verify.log -Force; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe verify 1000 10 100; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe info; Stop-Transcript
+Process ID: 10784
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\<user>\MCPU-work\v38\results\scn2-verify.log
+ring: dropping 8096 stale byte(s) left by an earlier run (wp 8096)
+verify: 1000 frames, 162529 writes x run 1 per frame (~10/1000 of lines), readback every 100
+initial FULL: 16252928 lines, 1044.3 MB in 7.4 s
+frame   100: delta lines   161734  readback 7.5 s: mirror == card
+frame   200: delta lines   161717  readback 7.5 s: mirror == card
+frame   300: delta lines   161752  readback 7.5 s: mirror == card
+frame   400: delta lines   161688  readback 7.5 s: mirror == card
+frame   500: delta lines   161696  readback 7.5 s: mirror == card
+frame   600: delta lines   161708  readback 7.5 s: mirror == card
+frame   700: delta lines   161739  readback 7.5 s: mirror == card
+frame   800: delta lines   161696  readback 7.5 s: mirror == card
+frame   900: delta lines   161701  readback 7.5 s: mirror == card
+frame  1000: delta lines   161720  readback 7.5 s: mirror == card
+negative control (one byte flipped): 1 line differs -> comparison works
+RESULT: PASS (1000 frames, 161721623 delta lines)
+driver: ring bus 0x800000 size 4198400 (ring 4096 KiB) armed true setup 0x0 query 0xc00000bb
+card: 0x44c 0x3 ops 1015
+SCN2 status 0x1e: busy 0 en 1 bme 1 ring_idle 1 ddr_ready 1
+sys fence 0x4fc 0x80000000: quiet 1 bridge_dead 0 watchdog timeouts 0 refused bursts 0
+  frames       1004
+  line writes  162529112
+  lines sent   16252928
+  groups sent  507904
+  clocks       590450264
+  anomalies    0
+  wp           1474838776
+  rp           1474838776
+  ops          1015
+**********************
+Windows PowerShell transcript end
+End time: 20261209201227
+**********************

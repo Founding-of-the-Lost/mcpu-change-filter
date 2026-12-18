@@ -1,0 +1,18 @@
+ddr5-bench: 1040 MB working set, 5 frames per point, 28 hardware threads
+full 1 GB copy,  1 thread(s): 0.074 s  (14.1 GB/s)
+full 1 GB copy, 28 thread(s): 0.028 s  (37.7 GB/s)
+
+find-what-changed (diff + update mirror), seconds per frame
+changed   threads   wall s   CPU-equiv s   changed lines
+  0.1 %       1      0.092       0.092          16241
+  0.1 %      28      0.028       0.778          16244
+  1.0 %       1      0.102       0.102         161723
+  1.0 %      28      0.027       0.758         161723
+ 10.0 %       1      0.113       0.113        1546667
+ 10.0 %      28      0.029       0.807        1546691
+ 30.0 %       1      0.148       0.148        4212666
+ 30.0 %      28      0.032       0.899        4212213
+ 50.0 %       1      0.179       0.179        6395343
+ 50.0 %      28      0.035       0.975        6394703
+
+(mirror == data checked after every point; CPU-equiv = wall x threads, an upper bound)

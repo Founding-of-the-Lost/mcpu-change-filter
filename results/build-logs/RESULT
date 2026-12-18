@@ -1,0 +1,1 @@
+seed 3 PASS {'v32.clk50_global': 69.2, 'clk125_clk': 149.6, 'pclk_clk': 132.6, 's7pciephy_clkin_signal': 131.9, 'from592_clk': 126.5, 'history.tck_clk': 121.5, 'oob_probe.source_global': 136.7, 'rx_probe.ref_global': 133.7, 'from213_clk': 43.2, 'k7ddr_sub.main_clkout_buf0': 83.1, 'k7ddr_sub.idelay_clk': 709.2}

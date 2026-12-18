@@ -1,0 +1,130 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261208212043
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\<user>\MCPU-work\v38\results\diag-read.ps1
+Process ID: 14564
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+line 21 op 10: MISMATCH first byte 24 pcie 30 uart 40
+  commands 21  byte-identical 20  mismatched 1  skipped(UART-framing) 0
+--- read 1
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+100: ffffffff
+104: ffffffff
+108: ffffffff
+10c: ffffffff
+110: ffffffff
+114: ffffffff
+118: ffffffff
+11c: ffffffff
+120: ffffffff
+124: ffffffff
+128: ffffffff
+12c: ffffffff
+--- read 2
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+100: ffffffff
+104: ffffffff
+108: ffffffff
+10c: ffffffff
+110: ffffffff
+114: ffffffff
+118: ffffffff
+11c: ffffffff
+120: ffffffff
+124: ffffffff
+128: ffffffff
+12c: ffffffff
+--- read 3
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+100: ffffffff
+104: ffffffff
+108: ffffffff
+10c: ffffffff
+110: ffffffff
+114: ffffffff
+118: ffffffff
+11c: ffffffff
+120: ffffffff
+124: ffffffff
+128: ffffffff
+12c: ffffffff
+--- read 4
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+100: ffffffff
+104: ffffffff
+108: ffffffff
+10c: ffffffff
+110: ffffffff
+114: ffffffff
+118: ffffffff
+11c: ffffffff
+120: ffffffff
+124: ffffffff
+128: ffffffff
+12c: ffffffff
+--- read 5
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+100: ffffffff
+104: ffffffff
+108: ffffffff
+10c: ffffffff
+110: ffffffff
+114: ffffffff
+118: ffffffff
+11c: ffffffff
+120: ffffffff
+124: ffffffff
+128: ffffffff
+12c: ffffffff
+--- read 6
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+100: ffffffff
+104: ffffffff
+108: ffffffff
+10c: ffffffff
+110: ffffffff
+114: ffffffff
+118: ffffffff
+11c: ffffffff
+120: ffffffff
+124: ffffffff
+128: ffffffff
+12c: ffffffff
+--- C11 header/status
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+000: 3150434d
+004: 00000001
+008: 00000004
+00c: 00000014
+010: 00000000
+014: ffffffff
+018: ffffffff
+01c: ffffffff
+020: 0000020a
+024: 00010005
+028: 00010000
+02c: 00000000
+**********************
+Windows PowerShell transcript end
+End time: 20261208212043
+**********************

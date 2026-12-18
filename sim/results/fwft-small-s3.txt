@@ -1,0 +1,42 @@
+(negative control: one mirror byte flipped on purpose; the FAIL line below is expected)
+  first bad line 192
+FAIL @1200854: negative control: 1 lines differ
+scn2 sim: 63488 lines (3 MiB), ring 64 KiB, 200 frames
+initial FULL: 63488 lines, 4079112 bytes on the ring, 1200854 cycles
+negative control: checker caught a deliberately flipped mirror byte
+frame   1: k=6348   run=198 mode=1 | written   6214 lines, sent   6214 lines in   224 groups,   399496 B (1.005x ideal-dense) | frame   33151 cyc, sync   120292 cyc
+frame   2: k=7      run=1   mode=0 | written      7 lines, sent      7 lines in     7 groups,      512 B (1.143x ideal-dense) | frame     131 cyc, sync      789 cyc
+frame   3: k=7      run=1   mode=1 | written      7 lines, sent      7 lines in     7 groups,      512 B (1.143x ideal-dense) | frame     131 cyc, sync      854 cyc
+frame   4: k=100    run=1   mode=0 | written    100 lines, sent    100 lines in    99 groups,     7200 B (1.125x ideal-dense) | frame    1496 cyc, sync     7226 cyc
+frame   5: k=100    run=1   mode=1 | written    100 lines, sent    100 lines in    99 groups,     7200 B (1.125x ideal-dense) | frame    1106 cyc, sync     7096 cyc
+frame   6: k=100    run=1   mode=0 | written    100 lines, sent    100 lines in    95 groups,     7168 B (1.120x ideal-dense) | frame    1561 cyc, sync     6900 cyc
+frame   7: k=100    run=1   mode=1 | written    100 lines, sent    100 lines in    97 groups,     7184 B (1.123x ideal-dense) | frame    1236 cyc, sync     7161 cyc
+frame   8: k=6348   run=1   mode=0 | written   6036 lines, sent   6036 lines in  1909 groups,   401584 B (1.040x ideal-dense) | frame   95421 cyc, sync   203752 cyc
+frame   9: k=7      run=30  mode=1 | written      7 lines, sent      7 lines in     1 groups,      464 B (1.036x ideal-dense) | frame      66 cyc, sync      529 cyc
+frame  10: k=100    run=179 mode=1 | written    100 lines, sent    100 lines in     4 groups,     6440 B (1.006x ideal-dense) | frame     586 cyc, sync     3976 cyc
+frame  19: k=634    run=46  mode=1 | written    634 lines, sent    634 lines in    31 groups,    40832 B (1.006x ideal-dense) | frame    2731 cyc, sync    13019 cyc
+frame  25: k=634    run=203 mode=1 | written    634 lines, sent    634 lines in    23 groups,    40768 B (1.005x ideal-dense) | frame    2731 cyc, sync    12629 cyc
+frame  40: k=634    run=232 mode=1 | written    634 lines, sent    634 lines in    23 groups,    40768 B (1.005x ideal-dense) | frame    3316 cyc, sync    12628 cyc
+frame  41: k=634    run=113 mode=1 | written    634 lines, sent    634 lines in    26 groups,    40792 B (1.005x ideal-dense) | frame    3511 cyc, sync    12759 cyc
+frame  44: k=634    run=41  mode=1 | written    634 lines, sent    634 lines in    36 groups,    40872 B (1.007x ideal-dense) | frame    3446 cyc, sync    13474 cyc
+frame  50: k=100    run=227 mode=1 | written    100 lines, sent    100 lines in     4 groups,     6440 B (1.006x ideal-dense) | frame     456 cyc, sync     2350 cyc
+frame  67: k=634    run=1   mode=1 | written    630 lines, sent    630 lines in   540 groups,    44648 B (1.107x ideal-dense) | frame    7801 cyc, sync    50199 cyc
+frame 74: disarmed mid-sync -> 12988 bursts dropped (violations), sync finished
+frame  83: k=634    run=237 mode=1 | written    634 lines, sent    634 lines in    23 groups,    40768 B (1.005x ideal-dense) | frame    3316 cyc, sync    12694 cyc
+frame  91: k=634    run=60  mode=1 | written    634 lines, sent    634 lines in    32 groups,    40840 B (1.007x ideal-dense) | frame    3381 cyc, sync    13084 cyc
+frame  93: k=634    run=3   mode=1 | written    631 lines, sent    631 lines in   217 groups,    42128 B (1.043x ideal-dense) | frame    5396 cyc, sync    23615 cyc
+frame 100: k=1      run=65  mode=1 | written      1 lines, sent      1 lines in     1 groups,       80 B (1.250x ideal-dense) | frame      66 cyc, sync      399 cyc
+frame 113: k=634    run=1   mode=1 | written    630 lines, sent    630 lines in   543 groups,    44672 B (1.108x ideal-dense) | frame    7021 cyc, sync    39150 cyc
+frame 133: k=634    run=1   mode=0 | written    626 lines, sent    626 lines in   549 groups,    44464 B (1.110x ideal-dense) | frame    9556 cyc, sync    39345 cyc
+frame 135: k=634    run=1   mode=1 | written    634 lines, sent    634 lines in   544 groups,    44936 B (1.107x ideal-dense) | frame    7021 cyc, sync    39215 cyc
+frame 150: k=2000   run=1   mode=0 | written   1965 lines, sent   1965 lines in  1243 groups,   135712 B (1.079x ideal-dense) | frame   30096 cyc, sync   133227 cyc
+frame 155: k=634    run=189 mode=1 | written    634 lines, sent    634 lines in    24 groups,    40776 B (1.005x ideal-dense) | frame    3316 cyc, sync    12824 cyc
+frame 157: k=634    run=1   mode=0 | written    632 lines, sent    632 lines in   548 groups,    44840 B (1.109x ideal-dense) | frame    9556 cyc, sync    39280 cyc
+frame 161: k=634    run=215 mode=1 | written    613 lines, sent    613 lines in    22 groups,    39416 B (1.005x ideal-dense) | frame    3316 cyc, sync    12174 cyc
+frame 166: k=634    run=152 mode=0 | written    634 lines, sent    634 lines in    22 groups,    40760 B (1.005x ideal-dense) | frame    5266 cyc, sync    12563 cyc
+frame 172: k=634    run=77  mode=0 | written    634 lines, sent    634 lines in    28 groups,    40808 B (1.006x ideal-dense) | frame    5266 cyc, sync    12889 cyc
+frame 178: k=634    run=2   mode=1 | written    631 lines, sent    631 lines in   302 groups,    42808 B (1.060x ideal-dense) | frame    4551 cyc, sync    26864 cyc
+frame 180: k=634    run=161 mode=0 | written    634 lines, sent    634 lines in    23 groups,    40768 B (1.005x ideal-dense) | frame    5266 cyc, sync    12564 cyc
+frame 200: k=7      run=227 mode=0 | written      7 lines, sent      7 lines in     1 groups,      464 B (1.036x ideal-dense) | frame     131 cyc, sync      529 cyc
+done: 45272445 cycles, 776049 lines sent / 776049 written, 733711 DMA bursts, 22430 status writes, violations 12988 (expected only from disarm tests)
+RESULT: PASS (0 failures)

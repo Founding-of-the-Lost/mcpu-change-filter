@@ -1,0 +1,58 @@
+; mcpubar.inf - MCPU FPGA PCIe BAR0 access driver (test-signed, local use only)
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider    = %Mfg%
+DriverVer   = 12/08/2026,1.3.8.0
+CatalogFile = mcpubar.cat
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %Disk%,,,""
+
+[SourceDisksFiles]
+mcpubar.sys = 1
+
+[Manufacturer]
+%Mfg% = Models,NTamd64
+
+[Models.NTamd64]
+%DevDesc% = McpuBar_Install, PCI\VEN_10EE&DEV_7021
+
+[McpuBar_Install.NT]
+CopyFiles = McpuBar_Files
+
+[McpuBar_Files]
+mcpubar.sys
+
+[McpuBar_Install.NT.HW]
+AddReg = McpuBar_Security, McpuBar_DmaRemap
+
+[McpuBar_Security]
+; SYSTEM and Administrators only
+HKR,,Security,,"D:P(A;;GA;;;SY)(A;;GA;;;BA)"
+
+[McpuBar_DmaRemap]
+; v38: opt this device into IOMMU DMA remapping (Windows 24H2+ per-device method). The card can then only reach
+; memory the driver mapped through the DMA adapter (the AllocateCommonBuffer ring) - a second fence, in the PC.
+HKR,"DMA Management","RemappingSupported",0x00010001,1
+
+[McpuBar_Install.NT.Services]
+AddService = mcpubar, 0x00000002, McpuBar_Service
+
+[McpuBar_Service]
+DisplayName   = %SvcDesc%
+ServiceType   = 1
+StartType     = 3
+ErrorControl  = 1
+ServiceBinary = %13%\mcpubar.sys
+
+[Strings]
+Mfg     = "MCPU Project (local test)"
+Disk    = "MCPU driver disk"
+DevDesc = "MCPU FPGA PCIe mailbox"
+SvcDesc = "MCPU FPGA PCIe BAR0 driver"

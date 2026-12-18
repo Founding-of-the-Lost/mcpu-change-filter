@@ -1,0 +1,44 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209200636
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command Start-Transcript C:\Users\<user>\MCPU-work\v38\results\scn2-smoke2.log -Force; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe smoke; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe info; Stop-Transcript
+Process ID: 20280
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\<user>\MCPU-work\v38\results\scn2-smoke2.log
+ring: dropping 80 stale byte(s) left by an earlier run (wp 80)
+fence check: driver ring bus 0x800000, 4096 KiB, armed true | card base 0x800000 log2 22
+before: sys fence refusals 0 watchdog 0 | ring violations 0
+DMA-free frame: 1 line write(s) into DDR3 (expect 1)
+delta sync k=  1: 1 lines in 1 groups, 80 ring bytes | refusals 0 ring viol 0 bridge_dead 0 -> ok
+delta sync k= 10: 10 lines in 10 groups, 728 ring bytes | refusals 0 ring viol 0 bridge_dead 0 -> ok
+delta sync k=100: 100 lines in 100 groups, 7208 ring bytes | refusals 0 ring viol 0 bridge_dead 0 -> ok
+RESULT: PASS
+driver: ring bus 0x800000 size 4198400 (ring 4096 KiB) armed true setup 0x0 query 0xc00000bb
+card: 0x44c 0x3 ops 4
+SCN2 status 0x1e: busy 0 en 1 bme 1 ring_idle 1 ddr_ready 1
+sys fence 0x4fc 0x80000000: quiet 1 bridge_dead 0 watchdog timeouts 0 refused bursts 0
+  frames       4
+  line writes  112
+  lines sent   100
+  groups sent  100
+  clocks       38196
+  anomalies    0
+  wp           8096
+  rp           8096
+  ops          4
+**********************
+Windows PowerShell transcript end
+End time: 20261209200636
+**********************

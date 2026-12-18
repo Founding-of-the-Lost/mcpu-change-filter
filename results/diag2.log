@@ -1,0 +1,64 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209023157
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\<user>\MCPU-work\v38\results\diag2.ps1
+Process ID: 4012
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+== counter-a
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 21 op 10: MISMATCH first byte 24 pcie 60 uart 40
+line 22 op 10: MISMATCH first byte 24 pcie 60 uart 40
+line 23 op 13: MISMATCH first byte 24 pcie 60 uart 40
+line 24 op 12: MISMATCH first byte 24 pcie 60 uart 40
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-counter-raw.jsonl
+  commands 1281  byte-identical 1161  mismatched 120  skipped(UART-framing) 0
+  PCIe: total 0.190 s, mean 148.1 us, best 129.9 us, worst 368.9 us per command
+  UART (recorded): total 20.716 s, mean 16171.9 us  ->  109x faster end to end
+== counter-b
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 21 op 10: MISMATCH first byte 24 pcie 68 uart 40
+line 22 op 10: MISMATCH first byte 24 pcie 68 uart 40
+line 23 op 13: MISMATCH first byte 24 pcie 68 uart 40
+line 24 op 12: MISMATCH first byte 24 pcie 68 uart 40
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-counter-raw.jsonl
+  commands 1281  byte-identical 1161  mismatched 120  skipped(UART-framing) 0
+  PCIe: total 0.186 s, mean 145.5 us, best 130.9 us, worst 351.1 us per command
+  UART (recorded): total 20.716 s, mean 16171.9 us  ->  111x faster end to end
+== primary
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 1596: UART framing-layer test (status 1) - not applicable to mailbox, skipped
+line 1597: UART framing-layer test (status 2) - not applicable to mailbox, skipped
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-primary-raw.jsonl
+  commands 1599  byte-identical 1597  mismatched 0  skipped(UART-framing) 2
+  PCIe: total 0.224 s, mean 140.4 us, best 128.7 us, worst 628.0 us per command
+  UART (recorded): total 25.826 s, mean 16171.3 us  ->  115x faster end to end
+== context
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 150 op 10: MISMATCH first byte 24 pcie 08 uart 00
+line 151 op 13: MISMATCH first byte 24 pcie 08 uart 00
+line 152 op 12: MISMATCH first byte 24 pcie 08 uart 00
+line 153 op 12: MISMATCH first byte 24 pcie 08 uart 00
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-context-raw.jsonl
+  commands 1089  byte-identical 149  mismatched 940  skipped(UART-framing) 0
+  PCIe: total 0.155 s, mean 142.4 us, best 130.4 us, worst 346.5 us per command
+  UART (recorded): total 17.600 s, mean 16161.2 us  ->  113x faster end to end
+**********************
+Windows PowerShell transcript end
+End time: 20261209023159
+**********************

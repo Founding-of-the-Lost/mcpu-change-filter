@@ -1,0 +1,13 @@
+target/
+image/
+driver/out/
+*.bit
+*.bin
+*.mcs
+*.prm
+*.fasm
+*.frames
+*.exe
+*.sys
+*.dll
+*.jou

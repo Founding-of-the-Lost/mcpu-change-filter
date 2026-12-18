@@ -1,0 +1,53 @@
+== prepare
+  "pass": true,
+  "kept_on_50mhz": 3390,
+  "mcpu_clock_mhz": 40,
+  "ddr_pll": {
+    "clkin": "raw 50 MHz (v32.clk50_global)",
+    "phy_clock_pins_on_ddr_pll": 327
+  "cell_count": 103280,
+seed 2 FAIL {'from592_clk': 113.3, 'from213_clk': 39.0} {'v32.clk50_global': 60.2, 'clk125_clk': 162.0, 'pclk_clk': 137.4, 's7pciephy_clkin_signal': 148.2, 'from592_clk': 113.3, 'history.tck_clk': 155.3, 'oob_probe.source_global': 123.0, 'rx_probe.ref_global': 151.1, 'from213_clk': 39.0, 'k7ddr_sub.main_clkout_buf0': 82.6, 'k7ddr_sub.idelay_clk': 744.6}
+seed 1 FAIL {'from592_clk': 113.1, 'from213_clk': 33.6, 'k7ddr_sub.main_clkout_buf0': 73.3} {'v32.clk50_global': 59.4, 'clk125_clk': 165.3, 'pclk_clk': 125.9, 's7pciephy_clkin_signal': 102.3, 'from592_clk': 113.1, 'history.tck_clk': 150.8, 'oob_probe.source_global': 158.5, 'rx_probe.ref_global': 140.4, 'from213_clk': 33.6, 'k7ddr_sub.main_clkout_buf0': 73.3, 'k7ddr_sub.idelay_clk': 524.7}
+seed 4 FAIL {'pclk_clk': 103.8, 'from592_clk': 118.1, 'k7ddr_sub.main_clkout_buf0': 79.9} {'v32.clk50_global': 70.4, 'clk125_clk': 160.0, 'pclk_clk': 103.8, 's7pciephy_clkin_signal': 148.1, 'from592_clk': 118.1, 'history.tck_clk': 132.0, 'oob_probe.source_global': 140.4, 'rx_probe.ref_global': 140.6, 'from213_clk': 43.2, 'k7ddr_sub.main_clkout_buf0': 79.9, 'k7ddr_sub.idelay_clk': 709.2}
+seed 3 PASS {'v32.clk50_global': 69.2, 'clk125_clk': 149.6, 'pclk_clk': 132.6, 's7pciephy_clkin_signal': 131.9, 'from592_clk': 126.5, 'history.tck_clk': 121.5, 'oob_probe.source_global': 136.7, 'rx_probe.ref_global': 133.7, 'from213_clk': 43.2, 'k7ddr_sub.main_clkout_buf0': 83.1, 'k7ddr_sub.idelay_clk': 709.2}
+using seed 3
+   RXDLYEN                  netlist=0 bitstream=LOGIC     INT_R_X89Y195.IMUX28
+   RXRATE1                  netlist=0 bitstream=LOGIC     INT_R_X89Y195.IMUX14
+   TXCHARDISPMODE4          netlist=0 bitstream=LOGIC     INT_R_X89Y195.IMUX31
+   TXCHARDISPVAL4           netlist=0 bitstream=LOGIC     INT_R_X89Y195.IMUX10
+   TXDATA34                 netlist=0 bitstream=LOGIC     INT_R_X89Y196.IMUX17
+   TXDATA36                 netlist=0 bitstream=LOGIC     INT_R_X89Y195.IMUX18
+== PCIe pin intent
+CFGDSDEVICENUMBER        netlist=00000        bitstream=0L000        MISMATCH
+CFGERRAERHEADERLOG       netlist=00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 bitstream=000000000000000000000000000000000000000000000000000000000000000L000000000000000000LL00000000000000000000000000LLLL00000000000000 MISMATCH
+CFGMGMTDI                netlist=00000000000000000000000000000000 bitstream=00000000000LL000000000000000LLLL MISMATCH
+CFGMGMTDWADDR            netlist=0000000000   bitstream=L000000000   MISMATCH
+LL2SENDASREQL not connected in netlist
+LL2SENDENTERL not connected in netlist
+PIPERX4DATA              netlist=0000000000000000 bitstream=000000LL000000LL MISMATCH
+PIPERX4STATUS            netlist=000          bitstream=0LL          MISMATCH
+PIPERX5DATA              netlist=0000000000000000 bitstream=LL00000000000000 MISMATCH
+PIPERX6DATA              netlist=0000000000000000 bitstream=LLLL000000000000 MISMATCH
+TRNTD                    netlist=0000000000000000000000000000000000000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL bitstream=000000000000000000000000000000000000000000000LL00L00000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL MISMATCH
+{'ok': 151, 'bad': 9}
+== IDs
+CFGVENDID                netlist=0001000011101110 bitstream=0001000011101110 OK
+CFGDEVID                 netlist=0111000000100001 bitstream=0111000000100001 OK
+CFGREVID                 netlist=00000000     bitstream=00000000     OK
+CFGSUBSYSVENDID          netlist=0001000011101110 bitstream=0001000011101110 OK
+CFGSUBSYSID              netlist=0000000000000111 bitstream=0000000000000111 OK
+{'ok': 5}
+== IBUFDS IN_USE present?
+0
+COR0 02003fe5 -> 022a3fe5 ; inserted 5 words ; 11443720 -> 11443740 bytes
+4e9070c55279cc4017084746258e6d4d3a6dd695e5f88dc30bd551cfd01d696c  asm/c11-v38-fast.bit
+== constcheck
+{'GTXE2_CHANNEL OK': 294, 'PCIE_2_1 OK': 773}
+== delay gap
+driven&delayed 233 driven&NO-delay 1 undriven&delayed 0
+  NO DELAY: TRNTECRCGEN refs have delay: [False, False]
+== selector
+INT_R_X89Y191.IMUX11.GFAN0
+INT_R_X89Y191.IMUX15.GFAN1
+== delays total: 487
+BUILD38_DONE

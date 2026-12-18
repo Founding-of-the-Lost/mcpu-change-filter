@@ -1,0 +1,76 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209023019
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\<user>\MCPU-work\v38\results\m3-step4.ps1
+Process ID: 6808
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+== 2. scn2-host info
+driver: ring bus 0x800000 size 4198400 (ring 4096 KiB) armed true setup 0x0 query 0xc00000bb
+card: 0x44c 0x3 ops 0
+SCN2 status 0x1e: busy 0 en 1 bme 1 ring_idle 1 ddr_ready 1
+sys fence 0x4fc 0x80000000: quiet 1 bridge_dead 0 watchdog timeouts 0 refused bursts 0
+  frames       0
+  line writes  0
+  lines sent   0
+  groups sent  0
+  clocks       0
+  anomalies    0
+  wp           0
+  rp           0
+  ops          0
+== 3. C11 regression (recorded UART campaigns replayed over PCIe)
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 21 op 10: MISMATCH first byte 24 pcie 48 uart 40
+line 22 op 10: MISMATCH first byte 24 pcie 48 uart 40
+line 23 op 13: MISMATCH first byte 24 pcie 48 uart 40
+line 24 op 12: MISMATCH first byte 24 pcie 48 uart 40
+line 25 op 12: MISMATCH first byte 24 pcie 48 uart 40
+line 45 op 11: MISMATCH first byte 24 pcie 68 uart 40
+line 46 op 11: MISMATCH first byte 24 pcie 68 uart 40
+line 47 op 13: MISMATCH first byte 24 pcie 68 uart 40
+line 48 op 12: MISMATCH first byte 24 pcie 68 uart 40
+line 49 op 12: MISMATCH first byte 24 pcie 68 uart 40
+line 69 op 10: MISMATCH first byte 24 pcie 5e uart 50
+line 70 op 10: MISMATCH first byte 24 pcie de uart d0
+line 71 op 13: MISMATCH first byte 24 pcie de uart d0
+line 72 op 12: MISMATCH first byte 24 pcie de uart d0
+line 73 op 12: MISMATCH first byte 24 pcie de uart d0
+line 93 op 11: MISMATCH first byte 24 pcie 78 uart 50
+line 94 op 11: MISMATCH first byte 24 pcie f8 uart d0
+line 95 op 13: MISMATCH first byte 24 pcie f8 uart d0
+line 96 op 12: MISMATCH first byte 24 pcie f8 uart d0
+line 97 op 12: MISMATCH first byte 24 pcie f8 uart d0
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-counter-raw.jsonl
+  commands 1281  byte-identical 1161  mismatched 120  skipped(UART-framing) 0
+  PCIe: total 0.191 s, mean 148.9 us, best 129.0 us, worst 3243.5 us per command
+  UART (recorded): total 20.716 s, mean 16171.9 us  ->  109x faster end to end
+STOPPED: C11 counter replay not byte-identical (exit 3)
+== System log since start (errors/warnings, or DMA/IOMMU/PCI/WHEA related)
+
+TimeCreated             Id LevelDisplayName ProviderName                     Msg                                                                                                                        
+-----------             -- ---------------- ------------                     ---                                                                                                                        
+12/9/2026 2:30:11 AM 10016 Warning          Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant Local Launch permission for the COM Server application with      
+                                                                             CLSID                                                                                                                      
+12/9/2026 2:30:11 AM 10016 Warning          Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant Local Launch permission for the COM Server application with      
+                                                                             CLSID                                                                                                                      
+12/9/2026 2:30:10 AM 10016 Warning          Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant Local Launch permission for the COM Server application with      
+                                                                             CLSID                                                                                                                      
+12/9/2026 2:30:06 AM 10016 Warning          Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant Local Launch permission for the COM Server application with      
+                                                                             CLSID
+**********************
+Windows PowerShell transcript end
+End time: 20261209023019
+**********************

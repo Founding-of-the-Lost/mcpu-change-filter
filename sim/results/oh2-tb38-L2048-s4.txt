@@ -1,0 +1,19 @@
+tb38: mailbox38 + bridge + scn2, 2048 lines, ring 16 KiB, sys 40 MHz / ddr 81.3 MHz
+C11 mailbox: 200 commands through the fake engine, all result words and errors ok
+dead DDR clock: SCN2 read failed after 1027 sys cycles, C11 unaffected, recovered
+initial FULL ok: 131592 ring bytes, 58953 sys cycles
+frame   1: k=2000   run=214 mode=1 written   1370 sent   1370 ok
+frame   2: k=0      run=213 mode=0 written      0 sent      0 ok
+frame   3: k=20     run=1   mode=1 written     20 sent     20 ok
+frame   4: k=0      run=30  mode=1 written      0 sent      0 ok
+frame   5: k=2000   run=241 mode=1 written   1425 sent   1425 ok
+frame   6: k=1      run=187 mode=0 written      1 sent      1 ok
+frame 13: disarmed mid-sync; ring drops 374, sys-fence refusals 1, quiet 1
+frame 17: DDR clock died mid-sync; watchdog timeouts 2, sys-fence refusals 171, quiet 1
+frame  20: k=1      run=1   mode=0 written      1 sent      1 ok
+frame 26: disarmed mid-sync; ring drops 1021, sys-fence refusals 172, quiet 1
+frame 34: DDR clock died mid-sync; watchdog timeouts 3, sys-fence refusals 365, quiet 1
+frame 39: disarmed mid-sync; ring drops 1603, sys-fence refusals 366, quiet 1
+frame  40: k=2000   run=129 mode=1 written   1485 sent   1485 ok
+done: 532804 sys cycles, 11246 delta lines, 12499 bursts; C11 ID still 3150434d
+RESULT: PASS (0 failures)

@@ -1,0 +1,151 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209201606
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command Start-Transcript C:\Users\<user>\MCPU-work\v38\results\scn2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $p permille; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe bench $p 3 20 }; & C:\Users\<user>\MCPU-work\v38\host-scn2\target\release\scn2-host.exe info; Stop-Transcript
+Process ID: 8460
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\<user>\MCPU-work\v38\results\scn2-bench.log
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ring: dropping 1474838776 stale byte(s) left by an earlier run (wp 1474838776)
+bench: 10/1000 -> 162529 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.381        7.083       1044.3
+B copy + diff        7.631        6.786       1044.3     3223 changed
+C card deltas        0.129        0.106        11.46   161718 sent
+ideal (changed lines x 64 B)                    0.21
+C vs B: wall 59.1x  host CPU 63.9x  bytes 55.58x ideal
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ring: dropping 1468164224 stale byte(s) left by an earlier run (wp 1468164224)
+bench: 1/1000 -> 16252 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.392        6.172       1044.3
+B copy + diff        7.649        6.188       1044.3       25 changed
+C card deltas        0.017        0.013         1.17    16245 sent
+ideal (changed lines x 64 B)                    0.00
+C vs B: wall 443.8x  host CPU 495.0x  bytes 720.16x ideal
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ring: dropping 1255586984 stale byte(s) left by an earlier run (wp 1255586984)
+bench: 100/1000 -> 1625292 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.381        6.828       1044.3
+B copy + diff        7.625        5.734       1044.3   279881 changed
+C card deltas        0.743        0.665       102.91  1547049 sent
+ideal (changed lines x 64 B)                   17.91
+C vs B: wall 10.3x  host CPU 8.6x  bytes 5.75x ideal
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ring: dropping 3077833360 stale byte(s) left by an earlier run (wp 3077833360)
+bench: 300/1000 -> 4875878 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.418        6.120       1044.3
+B copy + diff        7.604        6.255       1044.3  1898538 changed
+C card deltas        1.937        1.664       273.79  4214508 sent
+ideal (changed lines x 64 B)                  121.51
+C vs B: wall 3.9x  host CPU 3.8x  bytes 2.25x ideal
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+===== : The term '=====' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ... n2-bench.log -Force; foreach ($p in 10,1,100,300,500) { ===== bench $ ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (=====:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ring: dropping 4022766880 stale byte(s) left by an earlier run (wp 4022766880)
+bench: 500/1000 -> 8126464 writes x run 1 per frame; A/B 3 frames, C 20 frames; ring 4096 KiB
+per frame          wall s     host CPU s     MB moved    lines
+A full copy          7.382        6.359       1044.3
+B copy + diff        7.614        6.214       1044.3  4043267 changed
+C card deltas        2.927        2.407       413.63  6399502 sent
+ideal (changed lines x 64 B)                  258.77
+C vs B: wall 2.6x  host CPU 2.6x  bytes 1.60x ideal
+driver: ring bus 0x800000 size 4198400 (ring 4096 KiB) armed true setup 0x0 query 0xc00000bb
+card: 0x44c 0x3 ops 1155
+SCN2 status 0x1e: busy 0 en 1 bme 1 ring_idle 1 ddr_ready 1
+sys fence 0x4fc 0x80000000: quiet 1 bridge_dead 0 watchdog timeouts 0 refused bursts 0
+  frames       1134
+  line writes  547495902
+  lines sent   6399266
+  groups sent  507904
+  clocks       233971108
+  anomalies    0
+  wp           3469529832
+  rp           3469529832
+  ops          1155
+**********************
+Windows PowerShell transcript end
+End time: 20261209202602
+**********************

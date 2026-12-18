@@ -1,0 +1,25 @@
+tb38: mailbox38 + bridge + scn2, 2048 lines, ring 16 KiB, sys 40 MHz / ddr 23.0 MHz
+dead DDR clock: SCN2 read failed after 1027 sys cycles, C11 unaffected, recovered
+initial FULL ok: 131592 ring bytes, 63994 sys cycles
+frame   1: k=0      run=158 mode=0 written      0 sent      0 ok
+frame   2: k=1024   run=255 mode=0 written   1007 sent   1007 ok
+frame   3: k=20     run=107 mode=1 written     20 sent     20 ok
+frame   4: k=7      run=106 mode=1 written      7 sent      7 ok
+frame   5: k=0      run=40  mode=1 written      0 sent      0 ok
+frame   6: k=7      run=1   mode=0 written      7 sent      7 ok
+frame 13: disarmed mid-sync; ring drops 466, sys-fence refusals 1, quiet 1
+frame 17: DDR clock died mid-sync; watchdog timeouts 2, sys-fence refusals 2, quiet 1
+frame  20: k=0      run=207 mode=1 written      0 sent      0 ok
+frame 26: disarmed mid-sync; ring drops 811, sys-fence refusals 2, quiet 1
+frame 34: DDR clock died mid-sync; watchdog timeouts 3, sys-fence refusals 2, quiet 1
+frame 39: disarmed mid-sync; ring drops 1202, sys-fence refusals 3, quiet 1
+frame  40: k=0      run=1   mode=0 written      0 sent      0 ok
+frame 51: DDR clock died mid-sync; watchdog timeouts 4, sys-fence refusals 3, quiet 1
+frame 52: disarmed mid-sync; ring drops 1589, sys-fence refusals 3, quiet 1
+frame  60: k=1      run=1   mode=1 written      1 sent      1 ok
+frame 65: disarmed mid-sync; ring drops 1981, sys-fence refusals 4, quiet 1
+frame 68: DDR clock died mid-sync; watchdog timeouts 5, sys-fence refusals 5, quiet 1
+frame 78: disarmed mid-sync; ring drops 2422, sys-fence refusals 5, quiet 1
+frame  80: k=100    run=99  mode=1 written    100 sent    100 ok
+done: 2022512 sys cycles, 16400 delta lines, 20503 bursts; C11 ID still 3150434d
+RESULT: PASS (0 failures)
