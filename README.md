@@ -171,4 +171,4 @@ results/        M3 hardware logs (ddrinit, smoke, verify, bench, C11 regressions
 - [mcpu-pcie-bringup-log](https://github.com/Founding-of-the-Lost/mcpu-pcie-bringup-log), [mcpu-fabric-experiments](https://github.com/Founding-of-the-Lost/mcpu-fabric-experiments): earlier stages.
 - [mcpu-notes](https://github.com/Founding-of-the-Lost/mcpu-notes): project hub (idea, retrospective, reviews).
 
-License: not yet chosen.
+License: MIT, see `LICENSE`. Copyright (c) 2026 Founding-of-the-Lost. Third-party parts keep their own licenses: files adapted from LiteX/LitePCIe/LiteDRAM keep their BSD-2-Clause notices, and anything derived from the UCI handwritten-digits dataset stays under CC BY 4.0 with its attribution. No AMD/Xilinx files are included.
